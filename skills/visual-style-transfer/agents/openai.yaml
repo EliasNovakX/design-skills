@@ -1,0 +1,8 @@
+interface:
+  display_name: 视觉导演｜Visual DNA
+  short_description: 深度拆解视觉决策，提炼 Visual DNA，迁移新内容并生成、对比、诊断与迭代
+  default_prompt: 使用 $visual-style-transfer 分析这些参考图，将设计逻辑迁移到我的品牌和文案，生成图片并对比迭代。
+  icon_small: assets/icon.png
+  icon_large: assets/icon.png
+policy:
+  allow_implicit_invocation: true

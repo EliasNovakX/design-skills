@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌视觉全案"
+  short_description: "根据 Logo 和参考图逐张制作完整品牌案例展板，支持续作与原标锁定"
+  default_prompt: "使用 $brand-visual-series，先分析，再完成物料平面设计、真实文字排版、原标确定性应用与最终验证；不交付无字无标底图。"
