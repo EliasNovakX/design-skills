@@ -1,0 +1,21 @@
+{
+  "logo_sha256": "12a67cbcce0090e0f45a6e066df721a3b90382e39483baf825756a78e4b3cab5",
+  "background_sha256": "3af9985deb74a4aa2893ff34f90621c9aa163a5fe4d3d6712ddfc43bd25aabea",
+  "output_sha256": "e58c418accf5b0909cbf9669fe18732eacfaf9c72b2dbec927b1d2bc52d4ea33",
+  "original_size": [
+    160,
+    80
+  ],
+  "placed_size": [
+    160,
+    80
+  ],
+  "position": [
+    35,
+    36
+  ],
+  "mode": "native-size",
+  "source_unchanged": true,
+  "pixel_composite_verified": true,
+  "note": "Verifies deterministic alpha composite, not identity or visual quality."
+}
